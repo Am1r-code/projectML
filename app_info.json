@@ -1,0 +1,91 @@
+{
+ "regions": {
+  "Eastern Metropolitan": {
+   "lat": -37.7765,
+   "lon": 145.11987,
+   "count": 4605.0
+  },
+  "Eastern Victoria": {
+   "lat": -38.04668,
+   "lon": 145.33117,
+   "count": 8280.0
+  },
+  "Northern Metropolitan": {
+   "lat": -37.7542,
+   "lon": 144.9823,
+   "count": 8870.0
+  },
+  "Northern Victoria": {
+   "lat": -37.65038,
+   "lon": 144.59714,
+   "count": 4123.0
+  },
+  "South-Eastern Metropolitan": {
+   "lat": -37.98091,
+   "lon": 145.132495,
+   "count": 6162.0
+  },
+  "Southern Metropolitan": {
+   "lat": -37.857775000000004,
+   "lon": 145.0373,
+   "count": 7717.0
+  },
+  "Western Metropolitan": {
+   "lat": -37.781364999999994,
+   "lon": 144.87910499999998,
+   "count": 5498.0
+  },
+  "Western Victoria": {
+   "lat": -37.69575,
+   "lon": 144.57342,
+   "count": 4718.0
+  }
+ },
+ "council_areas": [
+  "Banyule",
+  "Bayside",
+  "Boroondara",
+  "Brimbank",
+  "Cardinia",
+  "Casey",
+  "Darebin",
+  "Frankston",
+  "Glen Eira",
+  "Greater Dandenong",
+  "Hobsons Bay",
+  "Hume",
+  "Kingston",
+  "Knox",
+  "Macedon Ranges",
+  "Manningham",
+  "Maribyrnong",
+  "Maroondah",
+  "Melbourne",
+  "Melton",
+  "Monash",
+  "Moonee Valley",
+  "Moorabool",
+  "Moreland",
+  "Nillumbik",
+  "Port Phillip",
+  "Stonnington",
+  "Unavailable",
+  "Whitehorse",
+  "Whittlesea",
+  "Wyndham",
+  "Yarra",
+  "Yarra Ranges"
+ ],
+ "methods": [
+  "S",
+  "SP",
+  "PI",
+  "VB",
+  "SA"
+ ],
+ "metrics": {
+  "rmse": 288216.8583559682,
+  "mae": 171976.6049103869,
+  "r2": 0.7908709462331012
+ }
+}
